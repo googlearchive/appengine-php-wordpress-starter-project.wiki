@@ -3,9 +3,13 @@ I seek to implement WordPress on the Google Appengine.  I have followed the proc
 RYO System Configuration:  SCP: Win7SP1 64bit; Mobo: ASUS Crosshair IV Formula Rev 1.02G; BIOS: American Megatrends Inc. V1005 08/06/2010; CPU: AMD Phenom II X4 965 C3 BE, 3.95 GHz; RAM: Corsair Dominator DDR3, 8 GB (2 x 4 GB); SATA III SSD: OCZ Vertex 240 GB; SATA III HDD: 1 x Seagate 2 TB, 2 x WD 500 GB, 1 x Seagate 300 GB, 3 x Seagate Replica 2TB USB3 (Automatic backup);  ODD: 1 x Plextor SATA DVD RW, 1 x ASUS SATA BlueRay DVD RW; VGA: ASUS EN6600TD PCIe; PSU: OCZ X-Stream 650W; Case: Eagle Tech-Skyhawk Server; Cooling: CPU-stock; 2 case fans. 
 
 Process:
-. Follow starter project steps to set up Google Appengine and Local Development environments.
-. Load starter project in Launcher, click Run, see busy for about 4 seconds, get yellow ! triangle by project id in Launcher.
-. Check Log and find this text, ending in "Process exited with Code 1":
+
+1. Follow starter project steps to set up Google Appengine and Local Development environments.
+
+2. Load starter project in Launcher, click Run, see busy for about 4 seconds, get yellow ! triangle by project id in Launcher.
+
+3. Check Log and find this text, ending in "Process exited with Code 1":
+
 ----
 2014-10-22 23:24:18 Running command: "['C:\\Python27\\pythonw.exe', 'C:\\Program Files (x86)\\Google\\google_appengine\\dev_appserver.py', '--skip_sdk_update_check=yes', '--port=8080', '--admin_port=8001', 'I:\\Data\\GitHub\\appengine-php-wordpress-starter-project']"
 Traceback (most recent call last):
@@ -32,7 +36,8 @@ Traceback (most recent call last):
 TypeError: must be string without null bytes or None, not str
 2014-10-22 23:24:22 (Process exited with code 1)
 ----
-. Created this request for assistance and posted it to the Project Wiki.
+
+4. Created this request for assistance and posted it to the Project Wiki.
 
 TIA for any assistance you can provide.
 
