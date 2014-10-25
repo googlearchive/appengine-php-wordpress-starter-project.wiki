@@ -8,11 +8,14 @@ RYO System Configuration:  SCP: Win7SP1 64bit; Mobo: ASUS Crosshair IV Formula R
 # Check Log and find Log File Text (below), ending in "Process exited with Code 1".
 # Created this request for assistance and posted it to the Project Wiki.
 
-<b>Update 2014 10 24; 11:45:</b><br>
+<b>Update 2014 10 24; 11:45 PDT:</b><br>
 Following the traceback in the log, I find that the problem arises as the DB Build process is reading the Windows 7 Registry to build a database of MIME-Types.  It seems that there is a string returned containing null bytes.  When I checked the registry (Computer\HKEY_CLASSES_ROOT\Mime\Database\Content Type\), I found that several entries had a null string for the (Default) key, rather than "Value not set".  I deleted these null strings so that all (Default) keys have either a null terminated string or "Value not set" indicated.  In checking the Extension key, I found that all are set with a null terminated string.  In any case, editing my registry to remove the null strings for the Default keys and verifying that all Extension keys are set made no difference in behavior, I am still seeing the exit with Code 1;  no joy yet. <br><br>
 
-<b>Update 2014 10 24; 23:45:</b><br>
+<b>Update 2014 10 24; 23:45 PDT:</b><br>
 Seeing no response to the above, I'll try implementing the Starter Project in a Win 8.1 VM running on my desktop.  Perhaps the less complex environment will work better.  Stay tuned for further developments... <br>
+
+<b>Update 2014 10 25; 11:20 PDT:</b><br>
+OK, partial success.  Implementing the GAE PHP WordPress Starter Project on the win 7 64 bit VM worked OK.  I am able to log in to WordPress running locally and post to the instance.  Next step is implementing CiviCRM within the WordPress Platform.  That ran into an error:  Path Too Long in copying files to the plugin directory.  So, I need to shorten the path.  My solution is to shorten the path length by going from: "appengine-php-wordpress-starter-project" in the path to "aephpwpsp" in the full path.  If all path references are "local" that should work.  Let's see... <br>
 
 TIA for any assistance you can provide.
 
