@@ -11,6 +11,8 @@ RYO System Configuration:  SCP: Win7SP1 64bit; Mobo: ASUS Crosshair IV Formula R
 <b>Update 2014 10 24:</b><br><br>
 Following the traceback in the log, I find that the problem arises as the DB Build process is reading the Windows 7 Registry to build a database of MIME-Types.  It seems that there is a string returned containing null bytes.  When I checked the registry (Computer\HKEY_CLASSES_ROOT\Mime\Database\Content Type\), I found that several entries had a null string for the (Default) key, rather than "Value not set".  I deleted these null strings so that all (Default) keys have either a null terminated string or "Value not set" indicated.  In checking the Extension key, I found that all are set with a null terminated string.  In any case, editing my registry to remove the null strings for the Default keys and verifying that all Extension keys are set made no difference in behavior, I am still seeing the exit with Code 1;  no joy yet. 
 
+
+
 TIA for any assistance you can provide.
 
 Don Hirst <br> 
