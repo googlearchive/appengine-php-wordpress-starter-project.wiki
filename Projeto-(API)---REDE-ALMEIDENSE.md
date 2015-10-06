@@ -1,0 +1,1 @@
+Objetivo de conhecer o funcionamento do projeto que hora se inicia,estou ciente da responsabilidade que tenho sobre a iniciativa.
